@@ -1,7 +1,7 @@
 {
-  "name": "skeletor-featured-image-focal-point",
-  "version": "1.0.0",
-  "description": "",
+  "name": "qb-featured-image-focal-point",
+  "version": "1.0.1",
+  "description": "Add a FocalPointPicker field to Document Settings to specify a point on the Featured Image.",
   "main": "index.js",
   "scripts": {
     "build": "wp-scripts build",

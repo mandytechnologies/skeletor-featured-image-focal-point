@@ -2,13 +2,19 @@
 namespace Mandy;
 
 /*
-Plugin Name: Quick Build Featured Image Focal Point
-Plugin URI:  https://quickbuildwebsite.com
-Description: Add a FocalPointPicker field to Document Settings to specify a point on the Featured Image.
-Version:     0.1
-Author:      Quick Build
-Author URI:  https://quickbuildwebsite.com
-Text Domain: quickbuild
+ * Plugin Name:           QB - Featured Image Focal Point
+ * Plugin URI:            https://github.com/mandytechnologies/skeletor-featured-image-focal-point
+ * Description:           Add a FocalPointPicker field to Document Settings to specify a point on the Featured Image.
+ * Version:               1.0.1
+ * Requires PHP:          7.0
+ * Requires at least:     6.1.0
+ * Tested up to:          6.8.2
+ * Author:                Quick Build
+ * Author URI:            https://www.quickbuildwebsite.com/
+ * License:               GPLv2 or later
+ * License URI:           https://www.gnu.org/licenses/
+ * Text Domain:           qb-featured-image-focal-point
+ * 
 */
 
 // Exit if accessed directly
@@ -102,3 +108,15 @@ class SkeletorFeaturedImageFocalPoint {
 
 
 add_action('after_setup_theme', ['\\Mandy\\SkeletorFeaturedImageFocalPoint', 'setup']);
+
+define('MANDY_FEATURED_IMAGE_FOCAL_POINT', '`1.0.1');
+
+require 'plugin-update-checker/plugin-update-checker.php';
+
+$update_checker = \Puc_v4_Factory::buildUpdateChecker(
+	'https://github.com/mandytechnologies/skeletor-featured-image-focal-point',
+	__FILE__,
+	'skeletor-featured-image-focal-point'
+);
+
+require_once( 'includes/class-plugin.php' );
